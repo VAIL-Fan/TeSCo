@@ -3,9 +3,9 @@
 [![Weights](https://img.shields.io/badge/🤗_Hugging_Face-Weights-yellow)](https://huggingface.co/bf0820/TeSCo)
 
 # Exploiting Textual Semantics for Robust Cross-View Object Correspondence
-🔮 Welcome to the official code of our work.
+🔮 Welcome to the official code of our TeSCo.
 
-[**TeSCo: Exploiting Textual Semantics for Robust Cross-View Object Correspondence**](https://arxiv.org/abs/2611.02356)<br>
+[**Exploiting Textual Semantics for Robust Cross-View Object Correspondence**](https://arxiv.org/abs/2611.02356)<br>
 B. Fan, Y. Feng, Y. Huang, and H. Fan<br>
 Advances in Neural Information Processing Systems (**NeurIPS**), 2026.<br>
 [[project](https://fb-reps.github.io/TeSCo/)] [[arXiv](https://arxiv.org/abs/2611.02356)]
