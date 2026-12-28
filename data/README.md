@@ -4,7 +4,7 @@ Where the Ego-Exo4D dataset goes. The image/video data is not in this repo (larg
 third-party-licensed); see [`../docs/SETUP.md`](../docs/SETUP.md) for where to obtain it and the
 exact layout expected here.
 
-What this directory does carry:
+This folder should contain the files below. They come from Ego-Exo4D and are not included in this repository:
 
 ```
 data/
